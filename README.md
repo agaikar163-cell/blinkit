@@ -8,7 +8,6 @@ Quick-commerce delivery time and on-time SLA analysis across Mumbai and Bengalur
 3. `python code/part_b.py`
 4. `python code/part_c.py`
 
-*(The `data/` directory is excluded from the repository because `generate_data.py` reproduces it deterministically.)*
 
 ## Key Findings Snapshot
 - **Clean orders:** 8971 across 28 days (Mumbai: 4483, Bengaluru: 4488)
